@@ -5,7 +5,7 @@ description: Hands bulk reading and summarizing to Gemini (free tier) instead of
 
 # Delegate to Gemini
 
-Tools: the `gemini-cli` MCP server (`ask-gemini`; load it with ToolSearch "gemini"). It needs the `gemini` CLI to be installed (`npm i -g @google/gemini-cli`) and a free API key from aistudio.google.com, saved as `GEMINI_API_KEY=...` in `~/.gemini/.env`. The Google-account login no longer works for personal accounts. Gemini reads files only in folders the user has trusted (run `gemini` there once).
+Tools: the `gemini-cli` MCP server (`ask-gemini`; load it with ToolSearch "gemini"). It needs the `gemini` CLI to be installed (`npm i -g @google/gemini-cli`) and a free API key from aistudio.google.com, saved as `GEMINI_API_KEY=...` in `~/.gemini/.env`. The Google-account login no longer works for personal accounts. Gemini reads files only in folders the user has trusted (run `gemini` there once). Free keys only work with Flash-Lite: set `"model": {"name": "gemini-3.5-flash-lite"}` in `~/.gemini/settings.json`, or Gemini hangs while retrying.
 
 ## When to delegate
 

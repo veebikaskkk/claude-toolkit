@@ -19,7 +19,7 @@ või Claude Code'is: `/plugin marketplace add veebikaskkk/claude-toolkit`, seej�
 | `video` | ElevenLabsi MCP ja `ai-video` skill (Remotion/ffmpeg/moviepy pipeline) | ~60 tokenit |
 | `free-ai` | Gemini MCP: suure teksti lugemine tasuta kvoodiga | ~60 tokenit |
 | `remotion` | Ametlikud Remotioni skillid | ~500 tokenit |
-| `superpowers` (valikuline, `--all`) | TDD, plaanimise, debugimise ja review skillid | ~850 tokenit + ~900 tokenit hook'i kaudu |
+| `superpowers` | TDD, plaanimise, debugimise ja review skillid | ~850 tokenit + ~900 tokenit hook'i kaudu |
 
 Skillid laaditakse täies mahus alles siis, kui neid on vaja. Pidevalt on kontekstis ainult kirjeldused.
 

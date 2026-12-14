@@ -1,6 +1,6 @@
 # claude-toolkit
 
-Minu isiklik Claude Code'i tööriistakast. Claude otsustab ise, millist tööriista millal kasutada.
+Minu isiklik Claude Code'i tööriistakast. Paigaldus jätab selle igal pool välja lülitatuks. Sisse lülitub see ainult [agentuur](https://github.com/veebikaskkk/agentuur) kaustas, kus Claude otsustab ise, millist tööriista millal kasutada.
 
 ## Paigaldus (üks kord arvutis)
 

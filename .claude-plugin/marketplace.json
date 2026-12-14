@@ -1,6 +1,9 @@
 {
   "name": "veebi",
-  "owner": { "name": "veebikaskkk", "url": "https://github.com/veebikaskkk" },
+  "owner": {
+    "name": "veebikaskkk",
+    "url": "https://github.com/veebikaskkk"
+  },
   "metadata": {
     "description": "Personal Claude Code toolkit: tool router, token saving, code intelligence, AI video production, free-model delegation.",
     "version": "1.0.0"
@@ -27,8 +30,16 @@
       "description": "Hands bulk reading and summarizing to Gemini (free tier) through gemini-mcp-tool, to save Claude usage."
     },
     {
+      "name": "eesti",
+      "source": "./plugins/eesti",
+      "description": "Estonian business context: law lookups in Riigi Teataja and company lookups in the e-Business Register."
+    },
+    {
       "name": "remotion",
-      "source": { "source": "github", "repo": "remotion-dev/skills" },
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/skills"
+      },
       "strict": false,
       "description": "Official Remotion skills (from remotion-dev/skills) for making videos in React code.",
       "skills": [
@@ -42,7 +53,10 @@
     },
     {
       "name": "superpowers",
-      "source": { "source": "github", "repo": "obra/superpowers" },
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      },
       "description": "Disciplined coding skills (from obra/superpowers): planning, TDD, systematic debugging and code review."
     }
   ]

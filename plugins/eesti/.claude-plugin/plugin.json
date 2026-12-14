@@ -1,0 +1,6 @@
+{
+  "name": "eesti",
+  "version": "1.0.0",
+  "description": "Estonian business context: law lookups in Riigi Teataja and company lookups in the e-Business Register.",
+  "author": { "name": "veebikaskkk" }
+}

@@ -18,6 +18,8 @@ Pick the tool for the job. Prefer whatever reads the fewest tokens. Check which 
 | Feature work, bug hunt or refactor larger than ~3 files | Superpowers skills: brainstorming, writing-plans, test-driven-development, systematic-debugging | superpowers |
 | Video, voiceover, captions, music or SFX | The `ai-video` skill | video |
 | Video built in React code | Remotion skills | remotion |
+| Estonian law, taxes, contracts | `eesti-oigus` skill (Riigi Teataja, not memory) | eesti |
+| An Estonian company or registry code | `ariregister` skill | eesti |
 | The user asks what usage costs | Run `npx ccusage@latest daily` (or `session`) | none |
 
 ## Token rules (always)

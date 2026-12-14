@@ -1,0 +1,8 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "AI video production: ElevenLabs MCP (voice, SFX), plus a pipeline skill for Remotion, moviepy and ffmpeg.",
+  "author": {
+    "name": "veebikaskkk"
+  }
+}

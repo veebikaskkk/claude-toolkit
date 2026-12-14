@@ -1,0 +1,8 @@
+{
+  "name": "code-intel",
+  "version": "1.0.0",
+  "description": "Serena (semantic code navigation) and Context7 (current library docs) MCP servers, to read less code and fix fewer outdated-API bugs.",
+  "author": {
+    "name": "veebikaskkk"
+  }
+}

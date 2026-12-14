@@ -1,0 +1,49 @@
+{
+  "name": "veebi",
+  "owner": { "name": "veebikaskkk", "url": "https://github.com/veebikaskkk" },
+  "metadata": {
+    "description": "Personal Claude Code toolkit: tool router, token saving, code intelligence, AI video production, free-model delegation.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "toolkit",
+      "source": "./plugins/toolkit",
+      "description": "Router skill that picks the right tool for each task, the /toolkit command and token-saving rules. Install this first."
+    },
+    {
+      "name": "code-intel",
+      "source": "./plugins/code-intel",
+      "description": "Serena (semantic code navigation) and Context7 (current library docs) MCP servers, to read less code and fix fewer outdated-API bugs."
+    },
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "AI video production: ElevenLabs MCP (voice, SFX), plus a pipeline skill for Remotion, moviepy and ffmpeg."
+    },
+    {
+      "name": "free-ai",
+      "source": "./plugins/free-ai",
+      "description": "Hands bulk reading and summarizing to Gemini (free tier) through gemini-mcp-tool, to save Claude usage."
+    },
+    {
+      "name": "remotion",
+      "source": { "source": "github", "repo": "remotion-dev/skills" },
+      "strict": false,
+      "description": "Official Remotion skills (from remotion-dev/skills) for making videos in React code.",
+      "skills": [
+        "./skills/remotion-best-practices",
+        "./skills/remotion-create",
+        "./skills/remotion-render",
+        "./skills/remotion-captions",
+        "./skills/remotion-multimedia",
+        "./skills/remotion-docs"
+      ]
+    },
+    {
+      "name": "superpowers",
+      "source": { "source": "github", "repo": "obra/superpowers" },
+      "description": "Disciplined coding skills (from obra/superpowers): planning, TDD, systematic debugging and code review."
+    }
+  ]
+}

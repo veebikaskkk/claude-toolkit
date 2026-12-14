@@ -1,0 +1,8 @@
+{
+  "name": "free-ai",
+  "version": "1.0.0",
+  "description": "Hands bulk reading and summarizing to Gemini (free tier) through gemini-mcp-tool, to save Claude usage.",
+  "author": {
+    "name": "veebikaskkk"
+  }
+}

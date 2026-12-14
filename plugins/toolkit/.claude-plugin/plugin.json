@@ -1,0 +1,8 @@
+{
+  "name": "toolkit",
+  "version": "1.0.0",
+  "description": "Router skill that picks the right tool for each task, the /toolkit command and token-saving rules. Install this first.",
+  "author": {
+    "name": "veebikaskkk"
+  }
+}
